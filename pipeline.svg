@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" role="img" aria-label="Pipeline: ingest, engineer, model, decide, ship">
+<style>
+text{font-family:Segoe UI,Helvetica,Arial,sans-serif}
+.pk{animation:move 5s ease-in-out infinite}@keyframes move{to{transform:translateX(720px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.rot{opacity:0}.rot.first{opacity:1}.pk{opacity:0}}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#F2A541"/><stop offset=".5" stop-color="#F2A541"/><stop offset="1" stop-color="#F2A541"/></linearGradient></defs>
+<rect width="900" height="140" rx="18" fill="#0D0E10"/>
+<line x1="90" y1="62" x2="810" y2="62" stroke="url(#g)" stroke-width="3"/>
+<circle class="pk" cx="90" cy="62" r="8" fill="#F2A541"/>
+<circle cx="90" cy="62" r="25" fill="#16181C" stroke="#F2A541" stroke-width="3"/><text x="90" y="68" font-size="17" fill="#EDEDED" text-anchor="middle" font-weight="700">1</text><text x="90" y="110" font-size="16" fill="#EDEDED" text-anchor="middle" font-weight="700">Ingest</text><text x="90" y="128" font-size="12" fill="#8E949E" text-anchor="middle" >Collect, validate</text>
+<circle cx="270" cy="62" r="25" fill="#16181C" stroke="#F2A541" stroke-width="3"/><text x="270" y="68" font-size="17" fill="#EDEDED" text-anchor="middle" font-weight="700">2</text><text x="270" y="110" font-size="16" fill="#EDEDED" text-anchor="middle" font-weight="700">Engineer</text><text x="270" y="128" font-size="12" fill="#8E949E" text-anchor="middle" >SQL, Python</text>
+<circle cx="450" cy="62" r="25" fill="#16181C" stroke="#F2A541" stroke-width="3"/><text x="450" y="68" font-size="17" fill="#EDEDED" text-anchor="middle" font-weight="700">3</text><text x="450" y="110" font-size="16" fill="#EDEDED" text-anchor="middle" font-weight="700">Model</text><text x="450" y="128" font-size="12" fill="#8E949E" text-anchor="middle" >Beat a baseline</text>
+<circle cx="630" cy="62" r="25" fill="#16181C" stroke="#F2A541" stroke-width="3"/><text x="630" y="68" font-size="17" fill="#EDEDED" text-anchor="middle" font-weight="700">4</text><text x="630" y="110" font-size="16" fill="#EDEDED" text-anchor="middle" font-weight="700">Decide</text><text x="630" y="128" font-size="12" fill="#8E949E" text-anchor="middle" >Cost-based rules</text>
+<circle cx="810" cy="62" r="25" fill="#16181C" stroke="#F2A541" stroke-width="3"/><text x="810" y="68" font-size="17" fill="#EDEDED" text-anchor="middle" font-weight="700">5</text><text x="810" y="110" font-size="16" fill="#EDEDED" text-anchor="middle" font-weight="700">Ship</text><text x="810" y="128" font-size="12" fill="#8E949E" text-anchor="middle" >API, app, Docker</text>
+</svg>

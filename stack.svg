@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="438" viewBox="0 0 900 438" role="img" aria-label="Tech stack: Languages: Python, SQL, Java; Machine learning: scikit-learn, XGBoost, LightGBM, imbalanced-learn, SHAP, TOPSIS; Data processing: pandas, NumPy, PyArrow, pandera, RapidFuzz; Data collection: Requests, BeautifulSoup, lxml, pypdf; Statistics: SciPy, Statsmodels, A/B testing, Hypothesis testing; Databases: MySQL, PostgreSQL, SQLite; APIs and apps: FastAPI, Pydantic, Uvicorn, Streamlit; Engineering: Docker, GitHub Actions, pytest, Ruff, pre-commit, Git; Visualisation and BI: Power BI, DAX, Excel, Matplotlib, Seaborn, Jupyter">
+<style>
+text{font-family:Segoe UI,Helvetica,Arial,sans-serif}
+.row rect{stroke-width:1.5;animation:wave 4.5s ease-in-out infinite}.row:nth-of-type(2n) rect{animation-delay:1.5s}@keyframes wave{50%{stroke-opacity:1;stroke-width:2.5}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.rot{opacity:0}.rot.first{opacity:1}.pk{opacity:0}}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#F2A541"/><stop offset=".5" stop-color="#F2A541"/><stop offset="1" stop-color="#F2A541"/></linearGradient></defs>
+<rect width="900" height="438" rx="18" fill="#0D0E10"/>
+<g class="row"><text x="205" y="40" font-size="15" fill="#F2A541" text-anchor="end" font-weight="700">Languages</text>
+<rect x="230" y="21" width="68" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="264.0" y="41" font-size="13" fill="#EDEDED" text-anchor="middle" >Python</text>
+<rect x="306" y="21" width="46" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="329.0" y="41" font-size="13" fill="#EDEDED" text-anchor="middle" >SQL</text>
+<rect x="360" y="21" width="53" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="386.5" y="41" font-size="13" fill="#EDEDED" text-anchor="middle" >Java</text>
+</g>
+<g class="row"><text x="205" y="86" font-size="15" fill="#F2A541" text-anchor="end" font-weight="700">Machine learning</text>
+<rect x="230" y="67" width="112" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="286.0" y="87" font-size="13" fill="#EDEDED" text-anchor="middle" >scikit-learn</text>
+<rect x="350" y="67" width="75" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="387.5" y="87" font-size="13" fill="#EDEDED" text-anchor="middle" >XGBoost</text>
+<rect x="433" y="67" width="83" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="474.5" y="87" font-size="13" fill="#EDEDED" text-anchor="middle" >LightGBM</text>
+<rect x="524" y="67" width="142" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="595.0" y="87" font-size="13" fill="#EDEDED" text-anchor="middle" >imbalanced-learn</text>
+<rect x="674" y="67" width="53" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="700.5" y="87" font-size="13" fill="#EDEDED" text-anchor="middle" >SHAP</text>
+<rect x="735" y="67" width="68" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="769.0" y="87" font-size="13" fill="#EDEDED" text-anchor="middle" >TOPSIS</text>
+</g>
+<g class="row"><text x="205" y="132" font-size="15" fill="#F2A541" text-anchor="end" font-weight="700">Data processing</text>
+<rect x="230" y="113" width="68" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="264.0" y="133" font-size="13" fill="#EDEDED" text-anchor="middle" >pandas</text>
+<rect x="306" y="113" width="61" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="336.5" y="133" font-size="13" fill="#EDEDED" text-anchor="middle" >NumPy</text>
+<rect x="375" y="113" width="75" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="412.5" y="133" font-size="13" fill="#EDEDED" text-anchor="middle" >PyArrow</text>
+<rect x="458" y="113" width="75" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="495.5" y="133" font-size="13" fill="#EDEDED" text-anchor="middle" >pandera</text>
+<rect x="541" y="113" width="90" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="586.0" y="133" font-size="13" fill="#EDEDED" text-anchor="middle" >RapidFuzz</text>
+</g>
+<g class="row"><text x="205" y="178" font-size="15" fill="#F2A541" text-anchor="end" font-weight="700">Data collection</text>
+<rect x="230" y="159" width="83" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="271.5" y="179" font-size="13" fill="#EDEDED" text-anchor="middle" >Requests</text>
+<rect x="321" y="159" width="120" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="381.0" y="179" font-size="13" fill="#EDEDED" text-anchor="middle" >BeautifulSoup</text>
+<rect x="449" y="159" width="53" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="475.5" y="179" font-size="13" fill="#EDEDED" text-anchor="middle" >lxml</text>
+<rect x="510" y="159" width="61" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="540.5" y="179" font-size="13" fill="#EDEDED" text-anchor="middle" >pypdf</text>
+</g>
+<g class="row"><text x="205" y="224" font-size="15" fill="#F2A541" text-anchor="end" font-weight="700">Statistics</text>
+<rect x="230" y="205" width="61" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="260.5" y="225" font-size="13" fill="#EDEDED" text-anchor="middle" >SciPy</text>
+<rect x="299" y="205" width="105" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="351.5" y="225" font-size="13" fill="#EDEDED" text-anchor="middle" >Statsmodels</text>
+<rect x="412" y="205" width="105" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="464.5" y="225" font-size="13" fill="#EDEDED" text-anchor="middle" >A/B testing</text>
+<rect x="525" y="205" width="157" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="603.5" y="225" font-size="13" fill="#EDEDED" text-anchor="middle" >Hypothesis testing</text>
+</g>
+<g class="row"><text x="205" y="270" font-size="15" fill="#F2A541" text-anchor="end" font-weight="700">Databases</text>
+<rect x="230" y="251" width="61" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="260.5" y="271" font-size="13" fill="#EDEDED" text-anchor="middle" >MySQL</text>
+<rect x="299" y="251" width="98" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="348.0" y="271" font-size="13" fill="#EDEDED" text-anchor="middle" >PostgreSQL</text>
+<rect x="405" y="251" width="68" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="439.0" y="271" font-size="13" fill="#EDEDED" text-anchor="middle" >SQLite</text>
+</g>
+<g class="row"><text x="205" y="316" font-size="15" fill="#F2A541" text-anchor="end" font-weight="700">APIs and apps</text>
+<rect x="230" y="297" width="75" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="267.5" y="317" font-size="13" fill="#EDEDED" text-anchor="middle" >FastAPI</text>
+<rect x="313" y="297" width="83" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="354.5" y="317" font-size="13" fill="#EDEDED" text-anchor="middle" >Pydantic</text>
+<rect x="404" y="297" width="75" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="441.5" y="317" font-size="13" fill="#EDEDED" text-anchor="middle" >Uvicorn</text>
+<rect x="487" y="297" width="90" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="532.0" y="317" font-size="13" fill="#EDEDED" text-anchor="middle" >Streamlit</text>
+</g>
+<g class="row"><text x="205" y="362" font-size="15" fill="#F2A541" text-anchor="end" font-weight="700">Engineering</text>
+<rect x="230" y="343" width="68" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="264.0" y="363" font-size="13" fill="#EDEDED" text-anchor="middle" >Docker</text>
+<rect x="306" y="343" width="127" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="369.5" y="363" font-size="13" fill="#EDEDED" text-anchor="middle" >GitHub Actions</text>
+<rect x="441" y="343" width="68" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="475.0" y="363" font-size="13" fill="#EDEDED" text-anchor="middle" >pytest</text>
+<rect x="517" y="343" width="53" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="543.5" y="363" font-size="13" fill="#EDEDED" text-anchor="middle" >Ruff</text>
+<rect x="578" y="343" width="98" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="627.0" y="363" font-size="13" fill="#EDEDED" text-anchor="middle" >pre-commit</text>
+<rect x="684" y="343" width="46" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="707.0" y="363" font-size="13" fill="#EDEDED" text-anchor="middle" >Git</text>
+</g>
+<g class="row"><text x="205" y="408" font-size="15" fill="#F2A541" text-anchor="end" font-weight="700">Visualisation and BI</text>
+<rect x="230" y="389" width="83" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="271.5" y="409" font-size="13" fill="#EDEDED" text-anchor="middle" >Power BI</text>
+<rect x="321" y="389" width="46" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="344.0" y="409" font-size="13" fill="#EDEDED" text-anchor="middle" >DAX</text>
+<rect x="375" y="389" width="61" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="405.5" y="409" font-size="13" fill="#EDEDED" text-anchor="middle" >Excel</text>
+<rect x="444" y="389" width="98" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="493.0" y="409" font-size="13" fill="#EDEDED" text-anchor="middle" >Matplotlib</text>
+<rect x="550" y="389" width="75" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="587.5" y="409" font-size="13" fill="#EDEDED" text-anchor="middle" >Seaborn</text>
+<rect x="633" y="389" width="75" height="30" rx="15" fill="#16181C" stroke="#F2A541" stroke-opacity=".6"/><text x="670.5" y="409" font-size="13" fill="#EDEDED" text-anchor="middle" >Jupyter</text>
+</g>
+</svg>

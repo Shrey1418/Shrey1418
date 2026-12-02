@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="How I Build">
+<style>
+text{font-family:Segoe UI,Helvetica,Arial,sans-serif}
+.u{animation:grow 3s ease-in-out infinite alternate;transform-origin:450px 46px}@keyframes grow{from{transform:scaleX(.35)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.rot{opacity:0}.rot.first{opacity:1}.pk{opacity:0}}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#F2A541"/><stop offset=".5" stop-color="#F2A541"/><stop offset="1" stop-color="#F2A541"/></linearGradient></defs>
+<rect x="300" width="300" height="38" rx="19" fill="#0D0E10"/><text x="450" y="26" font-size="19" fill="#EDEDED" text-anchor="middle" font-weight="700">How I Build</text><rect class="u" x="370" y="45" width="160" height="4" rx="2" fill="url(#g)"/>
+</svg>
