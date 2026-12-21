@@ -44,7 +44,7 @@
 
 <p align="center"><img src="h-next.svg" width="100%" alt="Next Up" /></p>
 
-<p align="center">New project started called ride-demand-risk.</p>
+<p align="center">Deploying ride-demand-risk project on streamlit.</p>
 
 <!--
 **Shrey1418/Shrey1418** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
