@@ -44,7 +44,7 @@
 
 <p align="center"><img src="h-next.svg" width="100%" alt="Next Up" /></p>
 
-<p align="center">Starting a new project.</p>
+<p align="center">Starting a new project called Proofline.</p>
 
 <!--
 **Shrey1418/Shrey1418** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
