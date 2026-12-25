@@ -44,4 +44,4 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="h-next.svg"><img src="light-h-next.svg" width="100%" alt="Next Up" /></picture></p>
 
-<p align="center">Ride-demand risk pipeline (NYC TLC data, dbt, Airflow, LightGBM), then a RAG project over automotive 10-K filings.</p>
+<p align="center">Started new project called Proofline.</p>
