@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/Shrey1418/soc-alert-triage"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-soc.svg"><img src="light-tile-soc.svg" width="49%" alt="SOC Alert Triage: Sorts security alerts so analysts can focus on likely real threats. A model scores each incident, then cost rules decide: escalate, review later or dismiss. Runs as an API." /></picture></a>
-  <a href="https://github.com/Shrey1418/hospital-readmission-risk-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-hospital.svg"><img src="light-tile-hospital.svg" width="49%" alt="Hospital Readmission: Predicts which diabetic patients may be readmitted within 30 days. The risk score helps pick who gets a follow-up call, and shows what drives the model. Runs as an API." /></picture></a>
+  <a href="https://github.com/Shrey1418/proofline"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-proofline.svg"><img src="light-tile-proofline.svg" width="49%" alt="Proofline: Answers questions on automotive 10-K filings. Numbers come from SEC data, text answers cite their passages, and unsupported questions get not found. Live app." /></picture></a>
   <a href="https://github.com/Shrey1418/loan-default-risk-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-loan.svg"><img src="light-tile-loan.svg" width="49%" alt="Loan Default Risk: Predicts which credit card customers may miss their next payment, using their past bills and repayments. It also shows what drives the predictions. Runs as an API." /></picture></a>
   <a href="https://github.com/Shrey1418/Car-Recommendation-Engine-"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-car.svg"><img src="light-tile-car.svg" width="49%" alt="Car Recommender: Asks about your budget and needs, removes cars that don't match, then ranks the rest by cost and crash safety. It explains each pick, and you can try it online." /></picture></a>
 </p>
@@ -29,7 +29,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="h-stack.svg"><img src="light-h-stack.svg" width="100%" alt="Tech Stack" /></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="stack.svg"><img src="light-stack.svg" width="100%" alt="Python, SQL, scikit-learn, XGBoost, LightGBM, SHAP, pandas, SciPy, FastAPI, Docker, Power BI" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="stack.svg"><img src="light-stack.svg" width="100%" alt="Python, SQL, scikit-learn, XGBoost, LightGBM, SHAP, RAG, LLM evaluation, pandas, SciPy, FastAPI, Docker, Power BI" /></picture></p>
 
 <br>
 
@@ -39,9 +39,3 @@
   <a href="https://github.com/Shrey1418/ab-testing-dashboard"><b>A/B Test</b></a> · 290,584 users, p = 0.19, recommended not shipping<br>
   <a href="https://github.com/Shrey1418/expense-variance-budget-analysis-dashboard"><b>Budget Variance</b></a> · $24.24M overspend isolated (synthetic data)
 </p>
-
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="h-next.svg"><img src="light-h-next.svg" width="100%" alt="Next Up" /></picture></p>
-
-<p align="center">Started new project called Proofline.</p>
