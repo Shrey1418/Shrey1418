@@ -22,6 +22,8 @@
 
 ## Analytics work
 
-- [A/B test analysis](https://github.com/Shrey1418/ab-testing-dashboard): 290,584 users, p = 0.19, recommended not shipping
-- [Expense variance and budget analysis](https://github.com/Shrey1418/expense-variance-budget-analysis-dashboard): $24.24M overspend isolated (synthetic data)
-- [ESG executive scorecard](https://github.com/Shrey1418/esg-executive-scorecard-dashboard): Power BI dashboard (synthetic data)
+<p align="center">
+  <a href="https://github.com/Shrey1418/ab-testing-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-ab-dark.svg"><img src="tile-ab-light.svg" width="32%" alt="A/B Test Analysis: Don’t ship, 290,584 users · p = 0.19"></picture></a>
+  <a href="https://github.com/Shrey1418/expense-variance-budget-analysis-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-expense-dark.svg"><img src="tile-expense-light.svg" width="32%" alt="Budget Variance: $24.24M, overspend isolated · synthetic data"></picture></a>
+  <a href="https://github.com/Shrey1418/esg-executive-scorecard-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-esg-dark.svg"><img src="tile-esg-light.svg" width="32%" alt="ESG Scorecard: 67 → 71, ESG score, 2022–24 · synthetic data"></picture></a>
+</p>
