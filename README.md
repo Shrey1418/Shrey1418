@@ -1,41 +1,27 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="header.svg"><img src="light-header.svg" width="100%" alt="Shrey Aggrawal, Data Scientist" /></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Shrey Aggrawal, Data Scientist. Open to DS, ML and Analyst roles."></picture></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shrey-aggrawal"><picture><source media="(prefers-color-scheme: dark)" srcset="btn-linkedin.svg"><img src="light-btn-linkedin.svg" width="130" alt="LinkedIn" /></picture></a>
-  <a href="https://7z92f9uefywnvu6bhjgchu.streamlit.app"><picture><source media="(prefers-color-scheme: dark)" srcset="btn-app.svg"><img src="light-btn-app.svg" width="130" alt="Live App" /></picture></a>
-  <a href="mailto:shreyaggrawal18@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="btn-email.svg"><img src="light-btn-email.svg" width="130" alt="Email" /></picture></a>
+  <a href="https://www.linkedin.com/in/shrey-aggrawal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" width="150" alt="LinkedIn"></picture></a>
+  <a href="https://proofline-4pjby6arafz83me9sxjltk.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-proofline-dark.svg"><img src="assets/btn-proofline-light.svg" width="150" alt="Try Proofline"></picture></a>
+  <a href="https://7z92f9uefywnvu6bhjgchu.streamlit.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-finder-dark.svg"><img src="assets/btn-finder-light.svg" width="150" alt="Try Car Finder"></picture></a>
+  <a href="mailto:shreyaggrawal18@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" width="150" alt="Email"></picture></a>
 </p>
 
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="h-work.svg"><img src="light-h-work.svg" width="100%" alt="Featured Work" /></picture></p>
+## Featured work
 
 <p align="center">
-  <a href="https://github.com/Shrey1418/soc-alert-triage"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-soc.svg"><img src="light-tile-soc.svg" width="49%" alt="SOC Alert Triage: Sorts security alerts so analysts can focus on likely real threats. A model scores each incident, then cost rules decide: escalate, review later or dismiss. Runs as an API." /></picture></a>
-  <a href="https://github.com/Shrey1418/proofline"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-proofline.svg"><img src="light-tile-proofline.svg" width="49%" alt="Proofline: Answers questions on automotive 10-K filings. Numbers come from SEC data, text answers cite their passages, and unsupported questions get not found. Live app." /></picture></a>
-  <a href="https://github.com/Shrey1418/loan-default-risk-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-loan.svg"><img src="light-tile-loan.svg" width="49%" alt="Loan Default Risk: Predicts which credit card customers may miss their next payment, using their past bills and repayments. It also shows what drives the predictions. Runs as an API." /></picture></a>
-  <a href="https://github.com/Shrey1418/Car-Recommendation-Engine-"><picture><source media="(prefers-color-scheme: dark)" srcset="tile-car.svg"><img src="light-tile-car.svg" width="49%" alt="Car Recommender: Asks about your budget and needs, removes cars that don't match, then ranks the rest by cost and crash safety. It explains each pick, and you can try it online." /></picture></a>
+  <a href="https://github.com/Shrey1418/proofline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-proofline-dark.svg"><img src="assets/tile-proofline-light.svg" width="49%" alt="Proofline: Cited answers from car-maker 10-Ks"></picture></a>
+  <a href="https://github.com/Shrey1418/soc-alert-triage"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-soc-dark.svg"><img src="assets/tile-soc-light.svg" width="49%" alt="SOC Alert Triage: Which incidents need an analyst?"></picture></a>
+  <a href="https://github.com/Shrey1418/loan-default-risk-prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-loan-dark.svg"><img src="assets/tile-loan-light.svg" width="49%" alt="Loan Default Risk: Who is likely to default, and why?"></picture></a>
+  <a href="https://github.com/Shrey1418/Car-Recommendation-Engine-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-car-dark.svg"><img src="assets/tile-car-light.svg" width="49%" alt="Car Recommender: Which car fits your needs and budget?"></picture></a>
 </p>
 
-<p align="center"><sub>*Versus escalating every incident, on 106,066 test incidents with an illustrative cost matrix.</sub></p>
+<sub>*Test set of 106,066 incidents, with an assumed (illustrative) cost matrix.</sub>
 
-<br>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Skills: Python, SQL, scikit-learn, XGBoost, LightGBM, SHAP, RAG, FastAPI, Docker, Power BI"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="h-build.svg"><img src="light-h-build.svg" width="100%" alt="How I Build" /></picture></p>
+## Analytics work
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="pipeline.svg"><img src="light-pipeline.svg" width="100%" alt="Ingest, engineer, model, decide, ship" /></picture></p>
-
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="h-stack.svg"><img src="light-h-stack.svg" width="100%" alt="Tech Stack" /></picture></p>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="stack.svg"><img src="light-stack.svg" width="100%" alt="Python, SQL, scikit-learn, XGBoost, LightGBM, SHAP, RAG, LLM evaluation, pandas, SciPy, FastAPI, Docker, Power BI" /></picture></p>
-
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="h-more.svg"><img src="light-h-more.svg" width="100%" alt="Analytics Work" /></picture></p>
-
-<p align="center">
-  <a href="https://github.com/Shrey1418/ab-testing-dashboard"><b>A/B Test</b></a> · 290,584 users, p = 0.19, recommended not shipping<br>
-  <a href="https://github.com/Shrey1418/expense-variance-budget-analysis-dashboard"><b>Budget Variance</b></a> · $24.24M overspend isolated (synthetic data)
-</p>
+- [A/B test analysis](https://github.com/Shrey1418/ab-testing-dashboard): 290,584 users, p = 0.19, recommended not shipping
+- [Expense variance and budget analysis](https://github.com/Shrey1418/expense-variance-budget-analysis-dashboard): $24.24M overspend isolated (synthetic data)
+- [ESG executive scorecard](https://github.com/Shrey1418/esg-executive-scorecard-dashboard): Power BI dashboard (synthetic data)
